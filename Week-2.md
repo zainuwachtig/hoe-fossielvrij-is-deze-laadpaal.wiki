@@ -1,4 +1,24 @@
-# Week 1
+# Week 2
+
+## Dinsdag
+Dinsdag heb ik video's gekeken van de Net Ninja over Svelte en Sveltekit. Op aanraden van Koop heb ik eerst in vanilla js een fetch gedaan die alle laadpalen in de buurt ophaalt, vervolgens heb ik dat in Sveltekit gedaan en liep vrijwel tegen geen problemen aan. Het fetchen van Svelte werkt bijna identiek als normaal, alleen met een functie genaamd [load](https://kit.svelte.dev/docs/loading). De longtitude en latitude, oftewel de locatie van de gebruiker, haal ik aan de clientside op.
+
+```javascript
+export async function load({ fetch }) {
+  const url = `https://ui-map.shellrecharge.com/api/map/v2/markers/${longitude - 0.05}/${longitude + 0.05}/${latitude - 0.05}/${latitude + 
+               0.05}/15`;
+  const response = await fetch(url);
+  const data = await response.json();
+
+  if (response.ok) {
+    return {
+      props: {
+        data
+      }
+    };
+  }
+}
+```
 
 ## Woensdag
 ### Gesprek met Robert
@@ -8,8 +28,11 @@ We hebben woensdagochtend met Robert een codereview gehad, hierin zijn een paar 
   * Handig voor rapid prototyping, opdrachtgever wil graag verschillende prototypes van het hele team
   * Leuk om een nieuw framework te leren
 
+### Samenwerken
 Iets voor het gesprek hebben Mark en ik besloten om samen te werken omdat we dezelfde user story hebben, met Sveltekit werken en tegen dezelfde problemen lopen. We hebben na het gesprek met Robert ook besloten wie wat voor de aankomende week gaat doen. Mark gaat aan de slag met de QR scanner en ik met de laadpalen in de buurt in een lijst krijgen.
 
+
+### Navigator is not defined
 Ik had de afgelopen week wat filmpjes gekeken over hoe Sveltekit werkt en ging gelijk aan de slag. Om te kijken wat de laadpalen in de buurt zijn heb ik eerst de locatie van de gebruiker nodig. Ik had dit stukje code al in vanilla javascript geschreven en probeerde het om te zetten, maar liep al snel tegen een error aan.
 
 ```javascript
