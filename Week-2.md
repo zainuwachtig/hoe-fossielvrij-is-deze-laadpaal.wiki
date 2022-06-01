@@ -1,5 +1,8 @@
 # Week 2
 
+## Maandag
+Maandag zijn we langs de Voorhoede geweest om onze voortgang te bespreken, ik had nog niet zo iets om te laten zien. Maar alleen de vraag hoe ik een API key kan krijgen van Shell om zo informatie te krijgen per paal. Die hadden zij niet en na het gesprek heb ik een mailtje gestuurd naar de API helpdesk van Shell. Ook kwam na het gesprek naar voren dat onze zes concepten vrij veel overlappen, in het begin is dat logisch, maar eind deze week of begin volgende week kijken we of we niet beter onze krachten kunnen bundelen. Dan ontvangt de opdrachtgever niet zes dezelfde applicaties in een ander jasje.
+
 ## Dinsdag
 Dinsdag heb ik video's gekeken van de Net Ninja over Svelte en Sveltekit. Op aanraden van Koop heb ik eerst in vanilla js een fetch gedaan die alle laadpalen in de buurt ophaalt, vervolgens heb ik dat in Sveltekit gedaan en liep vrijwel tegen geen problemen aan. Het fetchen van Svelte werkt bijna identiek als normaal, alleen met een functie genaamd [load](https://kit.svelte.dev/docs/loading). De longtitude en latitude, oftewel de locatie van de gebruiker, haal ik aan de clientside op.
 
