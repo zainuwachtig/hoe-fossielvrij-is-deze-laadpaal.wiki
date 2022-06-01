@@ -8,4 +8,6 @@ We hebben woensdagochtend met Robert een codereview gehad, hierin zijn een paar 
   * Handig voor rapid prototyping, opdrachtgever wil graag verschillende prototypes van het hele team
   * Leuk om een nieuw framework te leren
 
+Iets voor het gesprek hebben Mark en ik besloten om samen te werken omdat we dezelfde user story hebben, met Sveltekit werken en tegen dezelfde problemen lopen. We hebben na het gesprek met Robert ook besloten wie wat voor de aankomende week gaat doen. Mark gaat aan de slag met de QR scanner en ik met de laadpalen in de buurt in een lijst krijgen.
+
 
