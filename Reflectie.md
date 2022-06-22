@@ -52,7 +52,7 @@ Wij vinden van wel.
 
 ### Je hebt begrip hoe progressive enhancement elegant toe te passen. Je laat zien dat je cascade, inheritance en specificity kunt toepassen.
 
-Zie het kopje [Student laat zien hoe Progressive Enhancement toe te passen in Web Development.](#headers)
+Zie het kopje [Student laat zien hoe Progressive Enhancement toe te passen in Web Development.](#student-laat-zien-hoe-progressive-enhancement-toe-te-passen-in-web-development)
 
 ## Browser Technologies
 
